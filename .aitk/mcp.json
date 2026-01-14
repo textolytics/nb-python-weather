@@ -1,0 +1,8 @@
+{
+    "servers": {
+        "local-server-nb_python_weather": {
+            "type": "http",
+            "url": "http://localhost:3001/mcp"
+        }
+    }
+}

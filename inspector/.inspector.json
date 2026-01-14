@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nb_python_weather_http": {
+      "type": "streamable-http",
+      "url": "http://localhost:3001/mcp"
+    }
+  }
+}
